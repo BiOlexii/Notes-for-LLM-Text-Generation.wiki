@@ -4,5 +4,5 @@ What is LLM?
 
 > The advent of Large Language Models (LLMs) represents a seismic shift in the world of artificial intelligence. Their ability to process, generate, and understand user intent is fundamentally changing the way we interact with information and technology.
 
-Foundational Model and LLM, staring from Feb 2025
+Foundational Model and LLM, starting from Feb 2025
 
