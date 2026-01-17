@@ -199,5 +199,3 @@ Tips for study and review
 - Review speed-up techniques and categorize them by effect on output vs computation; note when you’d use each in a project.
 - Consider a hypothetical product (e.g., a chat assistant with multimodal inputs) and outline a development plan including data strategy, fine-tuning, evaluation, and deployment.
 
-If you want, I can tailor this into a printable one-page cheat sheet, a slide outline for a talk, or a fill-in study worksheet with prompts and answers.
-
